@@ -1,0 +1,16 @@
+### Footprint positions - created on 2026-04-02T10:56:20+0300 ###
+### Printed by KiCad version 9.0.7
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                Package                                PosX       PosY       Rot  Side
+D5        WS2812C-2020       LED_WS2812B-2020_PLCC4_2.0x2.0mm    25.6000    15.0000   90.0000  bottom
+D6        WS2812C-2020       LED_WS2812B-2020_PLCC4_2.0x2.0mm    31.6000    15.0000   90.0000  bottom
+D7        WS2812C-2020       LED_WS2812B-2020_PLCC4_2.0x2.0mm    37.6000    15.0000   90.0000  bottom
+D8        WS2812C-2020       LED_WS2812B-2020_PLCC4_2.0x2.0mm    43.6000    15.0000   90.0000  bottom
+D9        WS2812C-2020       LED_WS2812B-2020_PLCC4_2.0x2.0mm    49.6000    15.0000   90.0000  bottom
+K1        HFD4/5-LS1R        HFD4-SIGNAL                         17.1962     4.6053  180.0000  bottom
+R10       3_mOhms            R_2512_6332Metric                   57.3024     3.7592  180.0000  bottom
+R98       0_Ohm_0.125W_@±1%  R_0603_1608Metric                   40.8500    11.3000  180.0000  bottom
+R99       0_Ohm_0.125W_@±1%  R_0603_1608Metric                   40.8500     9.7500  180.0000  bottom
+S1        1301.9316          1313019316_A                        65.2500    15.1000    0.0000  bottom
+## End

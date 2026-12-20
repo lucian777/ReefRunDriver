@@ -1,0 +1,62 @@
+### Footprint positions - created on 2026-04-02T10:56:20+0300 ###
+### Printed by KiCad version 9.0.7
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                                                  Package                                                 PosX       PosY       Rot  Side
+C1        0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    45.9232    16.1090  180.0000  top
+C2        0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    49.1236    16.1090  180.0000  top
+C3        4.7_uF_50V_X7R                                       C_1206_3216Metric                                    45.1000    23.2000  -90.0000  top
+C4        4.7_uF_50V_X7R                                       C_1206_3216Metric                                    47.7000    23.2000  -90.0000  top
+C5        4.7_uF_50V_X7R                                       C_1206_3216Metric                                    50.3000    23.2000  -90.0000  top
+C6        1000_uF_@_35V,_Di_a10mm,_L=_20mm,_Lead_Spacing:_5mm  CP_Radial_D10.0mm_P5.00mm_FLAT                       11.9425    21.6242   90.0000  top
+C7        0.22_uF_X7R_16V__@±10%                               C_0603_1608Metric                                    42.7228    16.1090    0.0000  top
+C8        0.22_uF_X7R_16V__@±10%                               C_0603_1608Metric                                    13.2146    16.7000   90.0000  top
+C9        0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    21.8000     5.8000  -90.0000  top
+C10       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    23.6000     5.8000  -90.0000  top
+C11       1_uF_X7R_16V__@±10%                                  C_0603_1608Metric                                    14.8000     7.3250  -90.0000  top
+C12       1_uF_X7R_16V__@±10%                                  C_0603_1608Metric                                    22.2000    16.7000  -90.0000  top
+C13       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    18.1000     5.8000  -90.0000  top
+C14       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    13.2000     7.3250  -90.0000  top
+C15       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    20.4000    16.7000  -90.0000  top
+C16       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    24.3000    11.1000  -90.0000  top
+C17       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    18.6000    16.7000   90.0000  top
+C18       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    27.2000     5.8000   90.0000  top
+C19       10_nF_50V_X7R                                        C_0603_1608Metric                                    36.1637    13.0124  -90.0000  top
+C20       10_uF_16V_X7R                                        C_1206_3216Metric                                    32.8000     7.1000  180.0000  top
+C21       4.7_uF_50V_X7R                                       C_1206_3216Metric                                    38.3000    17.1000    0.0000  top
+C22       12_pF_50V_C0G(NP0)_@±5%                              C_0603_1608Metric                                    12.4000    13.8000    0.0000  top
+C23       12_pF_50V_C0G(NP0)_@±5%                              C_0603_1608Metric                                     9.4000    11.4000  -90.0000  top
+C24       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    11.6000     7.3250   90.0000  top
+C25       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                    27.0000    11.1000   90.0000  top
+C26       0.1_uF_16V_X7R__@±10%                                C_0603_1608Metric                                     6.7000    11.4000  -90.0000  top
+D1        RB751V40T1G                                          D_0603_1608Metric                                    16.8146    16.7000  -90.0000  top
+D3        LED_RED-0805                                         LED_0603_1608Metric                                  42.7228    12.7054    0.0000  top
+D4        STPS360AF                                            D_SOD-128                                            31.7000    17.0000  180.0000  top
+L1        2.2_nH                                               L_0603_1608Metric                                    20.1000     5.7875   90.0000  top
+L2        NR6028T220M                                          L_Sunlord_SWPA6045S                                  31.8000    11.8000  -90.0000  top
+Q1        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  60.2500     7.5800  180.0000  top
+Q2        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  72.9000     7.4027  -90.0000  top
+Q3        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  60.2500    15.5800  180.0000  top
+Q4        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  72.9000    15.4027  -90.0000  top
+Q5        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  60.2500    23.5800  180.0000  top
+Q6        NTMFS5C670NLT1G                                      ONSemi_SO-8FL_488AA                                  72.9000    23.4027  -90.0000  top
+Q7        MMBT4401-13-F                                        SOT-23                                                8.0000    15.0000  -90.0000  top
+R1        0_Ohm_0.125W_@±1%                                    R_0603_1608Metric                                    16.4000     5.8000  -90.0000  top
+R2        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    11.4146    16.7000   90.0000  top
+R3        4.7_kOhm_0.125W_@±1%                                 R_0603_1608Metric                                    15.0146    16.7000  -90.0000  top
+R4        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    42.7228    14.4326  180.0000  top
+R5        2.2_kOhm_0.125W_@±1%                                 R_0603_1608Metric                                    42.7228    11.0290    0.0000  top
+R6        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    42.7228     9.3526  180.0000  top
+R7        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    42.7250     7.6254  180.0000  top
+R8        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    28.9000     5.8000   90.0000  top
+R9        10_kOhm_0.125W_@±1%                                  R_0603_1608Metric                                    25.5000     5.8000   90.0000  top
+R11       49.9_kΩ_0.125W_±1%                                   R_0603_1608Metric                                    38.8637     8.3124  180.0000  top
+R12       9.53_kΩ_0.125W_±1%                                   R_0603_1608Metric                                    38.8637    10.0124    0.0000  top
+R13       330_Ω_0.125W_±1%                                     R_0603_1608Metric                                     8.0000    17.8625  180.0000  top
+U1        A89301GESSR                                          QFN-24-1EP_4x4mm_P0.5mm_EP2.65x2.65mm_ThermalVias    47.5600    11.9250   90.0000  top
+U2        ESP32-C3FH4                                          QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias      18.6146    11.3000   90.0000  top
+U3        AOZ1282CI                                            SOT-23-6                                             38.8637    13.0124   90.0000  top
+U4        AZ1117CR-3.3TRG1                                     SOT-89-3                                             25.7375    15.9000   90.0000  top
+U5        TCAN1042VDRBRQ1                                      VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm                 8.0000     7.3250  180.0000  top
+Y1        40MHz_±10ppm_10pF                                    Crystal_SMD_SeikoEpson_FA128-4Pin_2.0x1.6mm          12.4000    11.4000    0.0000  top
+## End
