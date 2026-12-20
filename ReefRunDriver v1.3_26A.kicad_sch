@@ -6972,13 +6972,13 @@
 		(uuid "a438344c-b4b7-4cc5-bc5c-969675e81c19")
 	)
 	(junction
-		(at 187.96 62.23)
+		(at 158.75 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6092296-7ad6-4a43-8e8e-e5e8f50e66f3")
 	)
 	(junction
-		(at 193.04 52.07)
+		(at 163.83 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aed00260-e0e3-4e86-9535-7d3ae2082266")
@@ -7044,7 +7044,7 @@
 		(uuid "efe29ef3-0c55-483f-a6ef-f1efce46d7dd")
 	)
 	(junction
-		(at 187.96 52.07)
+		(at 158.75 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f12609b6-0590-4e15-b7ec-840081401290")
@@ -7073,7 +7073,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 107.95) (xy 201.93 107.95)
+			(xy 139.7 91.44) (xy 135.89 91.44)
 		)
 		(stroke
 			(width 0)
@@ -7213,7 +7213,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 115.57) (xy 207.01 115.57)
+			(xy 135.89 99.06) (xy 140.97 99.06)
 		)
 		(stroke
 			(width 0)
@@ -7363,7 +7363,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 63.5) (xy 187.96 62.23)
+			(xy 158.75 50.8) (xy 158.75 49.53)
 		)
 		(stroke
 			(width 0)
@@ -7923,7 +7923,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 52.07) (xy 172.72 52.07)
+			(xy 146.05 39.37) (xy 143.51 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7963,7 +7963,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 93.98) (xy 201.93 93.98)
+			(xy 128.27 77.47) (xy 135.89 77.47)
 		)
 		(stroke
 			(width 0)
@@ -8053,7 +8053,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 62.23) (xy 187.96 62.23)
+			(xy 163.83 49.53) (xy 158.75 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8123,7 +8123,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 72.39) (xy 114.3 72.39)
+			(xy 107.95 72.39) (xy 110.49 72.39)
 		)
 		(stroke
 			(width 0)
@@ -8170,6 +8170,16 @@
 			(type default)
 		)
 		(uuid "a325e7b2-2fbc-4fd7-9008-a851a0b6451b")
+	)
+	(wire
+		(pts
+			(xy 120.65 72.39) (xy 123.19 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32d4776-6ac0-41d1-a88c-ea65f9945181")
 	)
 	(wire
 		(pts
@@ -8343,7 +8353,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 101.6) (xy 201.93 101.6)
+			(xy 128.27 85.09) (xy 135.89 85.09)
 		)
 		(stroke
 			(width 0)
@@ -8383,7 +8393,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 52.07) (xy 185.42 52.07)
+			(xy 158.75 39.37) (xy 156.21 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8773,7 +8783,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 59.69) (xy 193.04 62.23)
+			(xy 163.83 46.99) (xy 163.83 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8803,7 +8813,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 52.07) (xy 193.04 52.07)
+			(xy 158.75 39.37) (xy 163.83 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8843,7 +8853,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 43.18) (xy 187.96 52.07)
+			(xy 158.75 30.48) (xy 158.75 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9033,7 +9043,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 52.07) (xy 193.04 52.07)
+			(xy 168.91 39.37) (xy 163.83 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9195,7 +9205,7 @@
 	)
 	(global_label "0-10v"
 		(shape input)
-		(at 207.01 115.57 0)
+		(at 140.97 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9205,7 +9215,7 @@
 		)
 		(uuid "064ebe4b-797d-4546-8836-6ef42751ea5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.1637 115.57 0)
+			(at 150.1237 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,7 +9277,7 @@
 	)
 	(global_label "ADC"
 		(shape input)
-		(at 198.12 52.07 0)
+		(at 168.91 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9277,7 +9287,7 @@
 		)
 		(uuid "1e38d726-9fdc-4c7c-81d4-52b0008b6f1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.3274 52.07 0)
+			(at 174.1174 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9579,7 +9589,7 @@
 	)
 	(global_label "VM"
 		(shape input)
-		(at 194.31 93.98 180)
+		(at 128.27 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9589,7 +9599,7 @@
 		)
 		(uuid "558da733-573d-461f-b63c-835fa23807e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.7848 93.98 0)
+			(at 122.7448 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9699,7 +9709,7 @@
 	)
 	(global_label "0-10v"
 		(shape input)
-		(at 172.72 52.07 180)
+		(at 143.51 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9709,7 +9719,7 @@
 		)
 		(uuid "6fd8e611-7298-4162-bb1d-1dab2801d1b1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.5663 52.07 0)
+			(at 134.3563 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9867,7 +9877,7 @@
 	)
 	(global_label "TX2"
 		(shape input)
-		(at 114.3 72.39 0)
+		(at 123.19 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9877,7 +9887,7 @@
 		)
 		(uuid "7fbf659f-616f-4c7a-83f0-62c517a4c022")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.317 72.39 0)
+			(at 128.207 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10297,9 +10307,9 @@
 			)
 		)
 	)
-	(global_label "TX"
+	(global_label "TX2"
 		(shape input)
-		(at 205.74 107.95 0)
+		(at 139.7 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10309,7 +10319,7 @@
 		)
 		(uuid "d958cbe4-e1c8-441c-97c5-68eee56b73f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.9023 107.95 0)
+			(at 146.0718 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10607,7 +10617,7 @@
 			(uuid "2c7a1694-61f3-44fb-8978-c4f2d1475380")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND021")
 					(unit 1)
@@ -10722,7 +10732,7 @@
 			(uuid "428e9d40-65be-41c5-bb83-afbef51128a4")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C21")
 					(unit 1)
@@ -10890,7 +10900,7 @@
 			(uuid "fbd81b45-34f8-4cce-a822-259924869af0")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R5")
 					(unit 1)
@@ -10967,7 +10977,7 @@
 			(uuid "809b0e67-d824-45ac-b444-641ba294345b")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR09")
 					(unit 1)
@@ -10977,7 +10987,7 @@
 	)
 	(symbol
 		(lib_id "eC_4p_v1-eagle-import:R-EU_R0805")
-		(at 187.96 57.15 90)
+		(at 158.75 44.45 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10987,7 +10997,7 @@
 		(dnp no)
 		(uuid "0672653f-fb6d-43fa-9545-2a4f398622b5")
 		(property "Reference" "R3"
-			(at 186.69 59.055 0)
+			(at 157.48 46.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10997,8 +11007,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4.7 kOhm 0.125W @±1%"
-			(at 191.262 60.96 0)
+		(property "Value" "10 kOhm 0.125W @±1%"
+			(at 162.052 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11010,7 +11020,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11021,7 +11031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11032,7 +11042,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistor"
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11043,7 +11053,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "GENERIC"
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11053,8 +11063,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "4.7 kOhm 0.125W @±1%"
-			(at 187.96 57.15 0)
+		(property "Manufacturer_Part_Number" "10 kOhm 0.125W @±1%"
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11065,7 +11075,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11075,7 +11085,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11085,7 +11095,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11096,7 +11106,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11107,7 +11117,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11118,7 +11128,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 187.96 57.15 0)
+			(at 158.75 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11135,7 +11145,7 @@
 			(uuid "04f9925f-3075-44dc-aec4-9b3d89d9fa59")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R3")
 					(unit 1)
@@ -11212,7 +11222,7 @@
 			(uuid "eef4acf1-5318-4112-b6c9-9e8680e1560e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR016")
 					(unit 1)
@@ -11290,7 +11300,7 @@
 			(uuid "70d1e2f1-65c0-485c-9140-950450c4ef80")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$010")
 					(unit 1)
@@ -11368,7 +11378,7 @@
 			(uuid "b8f0773e-7792-4d8a-b6e7-689d0be18b60")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND010")
 					(unit 1)
@@ -11446,7 +11456,7 @@
 			(uuid "6ad144d3-2648-4643-99e0-bc0a87973ef1")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR08")
 					(unit 1)
@@ -11524,7 +11534,7 @@
 			(uuid "6ad6f9e4-805d-44ca-9b28-ae8ea17a5525")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR015")
 					(unit 1)
@@ -11692,7 +11702,7 @@
 			(uuid "0592f5be-0bf4-47f4-9376-7d72e157a420")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R99")
 					(unit 1)
@@ -11770,7 +11780,7 @@
 			(uuid "81f1c2f1-13d9-4cf9-a5ac-a9e0ac9b9f43")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$05")
 					(unit 1)
@@ -11847,7 +11857,7 @@
 			(uuid "c74b9a43-6601-43dd-9aae-ac9fd50b3355")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR06")
 					(unit 1)
@@ -11925,7 +11935,7 @@
 			(uuid "e39b9bbf-e5d2-4a99-83b2-28add60cf7dd")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$09")
 					(unit 1)
@@ -12005,7 +12015,7 @@
 			(uuid "2c1e7d89-1631-4a71-bf25-1a95bf93cb50")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "NT1")
 					(unit 1)
@@ -12171,7 +12181,7 @@
 			(uuid "ec511d44-ae9b-49d6-b4cc-2c4dbce37bb9")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C14")
 					(unit 1)
@@ -12337,7 +12347,7 @@
 			(uuid "56ddda5c-0fdd-4f25-be74-b3de4eaad3ae")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C12")
 					(unit 1)
@@ -12452,7 +12462,7 @@
 			(uuid "e2412bec-dbd8-40ac-9597-d9275fb9fa2a")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C3")
 					(unit 1)
@@ -12530,7 +12540,7 @@
 			(uuid "400852ba-534c-432a-810d-015a5ab926a5")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$02")
 					(unit 1)
@@ -12696,7 +12706,7 @@
 			(uuid "a9f39e5a-e006-4c87-8c8b-fb5c1aaef0ee")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C15")
 					(unit 1)
@@ -12811,7 +12821,7 @@
 			(uuid "09d94efe-5918-4ac7-9073-62a12d87c5ce")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R11")
 					(unit 1)
@@ -12889,7 +12899,7 @@
 			(uuid "4f74fb61-2782-4465-8a51-cc052708db2c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$08")
 					(unit 1)
@@ -12968,7 +12978,7 @@
 			(uuid "49e3700a-8786-42bb-ba5a-e44d86663d7c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND09")
 					(unit 1)
@@ -13046,7 +13056,7 @@
 			(uuid "f997634e-4d1b-4285-ab56-1aae9195590c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$07")
 					(unit 1)
@@ -13214,7 +13224,7 @@
 			(uuid "8eb0ce14-b145-4a3b-a788-6d7aedf53484")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R9")
 					(unit 1)
@@ -13382,7 +13392,7 @@
 			(uuid "e4ffddf0-aba5-4a16-bccc-4c6e8e46ff5a")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C25")
 					(unit 1)
@@ -13411,7 +13421,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1 uF 16V X7R  @±10%"
+		(property "Value" "1 uF 16V X7R  @±10%"
 			(at 58.4 28.97 90)
 			(hide yes)
 			(show_name no)
@@ -13466,7 +13476,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0.1 uF 16V X7R  @±10%"
+		(property "Manufacturer_Part_Number" "1 uF 16V X7R  @±10%"
 			(at 57.15 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -13548,7 +13558,7 @@
 			(uuid "047737f7-be8c-4c6f-82a4-047f236ecd6c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C10")
 					(unit 1)
@@ -13626,7 +13636,7 @@
 			(uuid "469e9c82-d211-4398-a496-8c428f82958c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR04")
 					(unit 1)
@@ -13705,7 +13715,7 @@
 			(uuid "b6c3f129-f262-4414-8a65-50172b57571b")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND06")
 					(unit 1)
@@ -13783,7 +13793,7 @@
 			(uuid "28f88ebf-0615-4ddf-ab2f-5af0fac5e6b6")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR02")
 					(unit 1)
@@ -13893,7 +13903,7 @@
 			(uuid "5fe68b03-43a7-44b1-b0db-dc4be7b61736")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D5")
 					(unit 1)
@@ -14008,7 +14018,7 @@
 			(uuid "72e3d0a0-657a-43ed-b1da-5c85d97de61d")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C20")
 					(unit 1)
@@ -14037,7 +14047,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1 uF 16V X7R  @±10%"
+		(property "Value" "1 uF 16V X7R  @±10%"
 			(at 87.87 45.7 90)
 			(hide yes)
 			(show_name no)
@@ -14092,7 +14102,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0.1 uF 16V X7R  @±10%"
+		(property "Manufacturer_Part_Number" "1 uF 16V X7R  @±10%"
 			(at 90.17 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -14174,7 +14184,7 @@
 			(uuid "1a95dd54-973a-4430-9a31-7be079927dee")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C17")
 					(unit 1)
@@ -14342,7 +14352,7 @@
 			(uuid "4f7cd99d-7f08-46ca-b8f5-3752e16763d4")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R6")
 					(unit 1)
@@ -14420,7 +14430,7 @@
 			(uuid "29fe338b-9fd0-446d-8be6-d452eae452ed")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND019")
 					(unit 1)
@@ -14519,7 +14529,7 @@
 			(uuid "2e32c8f3-2a4d-434e-9bf7-98a1535740b8")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "JP1")
 					(unit 1)
@@ -14687,7 +14697,7 @@
 			(uuid "2de530a1-dea6-461c-b91d-ba5ae3d11d67")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C22")
 					(unit 1)
@@ -14853,7 +14863,7 @@
 			(uuid "2dcc1129-60c4-460b-afe5-ba8f0fc9a4a5")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C18")
 					(unit 1)
@@ -14863,7 +14873,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 204.47 93.98 270)
+		(at 138.43 77.47 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14874,7 +14884,7 @@
 		(fields_autoplaced yes)
 		(uuid "49f5ec27-1837-4269-9589-1087f88b77b1")
 		(property "Reference" "H4"
-			(at 208.28 93.9799 90)
+			(at 142.24 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14885,7 +14895,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 204.4701 96.52 0)
+			(at 138.4301 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14897,7 +14907,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
-			(at 204.47 93.98 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14908,7 +14918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 93.98 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14919,7 +14929,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 204.47 93.98 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14930,7 +14940,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 204.47 93.98 90)
+			(at 138.43 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14944,7 +14954,7 @@
 			(uuid "e5e249f2-fead-4a02-89e1-ae138757d134")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H4")
 					(unit 1)
@@ -15059,7 +15069,7 @@
 			(uuid "8c608d8e-3586-4bfe-a1bd-ed2c7cdaa376")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C4")
 					(unit 1)
@@ -15069,7 +15079,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 199.39 107.95 90)
+		(at 133.35 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15080,7 +15090,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d22c34c-7bb6-472e-994f-22a7920d7e25")
 		(property "Reference" "H6"
-			(at 198.12 104.14 90)
+			(at 132.08 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15090,7 +15100,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 199.3899 105.41 0)
+			(at 133.3499 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15102,7 +15112,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
-			(at 199.39 107.95 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15113,7 +15123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 107.95 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15124,7 +15134,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 199.39 107.95 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15135,7 +15145,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 199.39 107.95 90)
+			(at 133.35 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15149,7 +15159,7 @@
 			(uuid "b7cb0d26-212d-4665-86a7-bec8529d166a")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H6")
 					(unit 1)
@@ -15228,7 +15238,7 @@
 			(uuid "d6d187e5-6e43-47ad-9a8e-5f2455456ee2")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND01")
 					(unit 1)
@@ -15307,7 +15317,7 @@
 			(uuid "71353f63-97b7-4920-b89f-00b6ce707da1")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND030")
 					(unit 1)
@@ -15317,7 +15327,7 @@
 	)
 	(symbol
 		(lib_id "Adafruit QT Py ESP32-C3-eagle-import:CAP_CERAMIC_0402NO")
-		(at 193.04 57.15 0)
+		(at 163.83 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15327,7 +15337,7 @@
 		(dnp no)
 		(uuid "563a7481-abca-4202-8ce5-d1d0c14be3dc")
 		(property "Reference" "C8"
-			(at 190.75 55.9 90)
+			(at 161.54 43.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15337,7 +15347,7 @@
 			)
 		)
 		(property "Value" "0.22 uF X7R 16V  @±10%"
-			(at 195.34 55.9 90)
+			(at 166.13 43.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +15358,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,7 +15369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15370,7 +15380,7 @@
 			)
 		)
 		(property "Description" "Ceramic Capacitor"
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15381,7 +15391,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "GENERIC"
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15392,7 +15402,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0.22 uF X7R 16V  @±10%"
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15403,7 +15413,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15413,7 +15423,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 193.04 57.15 0)
+			(at 163.83 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15423,7 +15433,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 193.04 57.15 90)
+			(at 163.83 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15434,7 +15444,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 193.04 57.15 90)
+			(at 163.83 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15445,7 +15455,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 193.04 57.15 90)
+			(at 163.83 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15456,7 +15466,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 193.04 57.15 90)
+			(at 163.83 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15473,7 +15483,7 @@
 			(uuid "9cd6a148-23a5-432e-899f-c295566cc876")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C8")
 					(unit 1)
@@ -15550,7 +15560,7 @@
 			(uuid "852bfeb0-54ee-4379-92c1-5eca03876739")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR013")
 					(unit 1)
@@ -15627,7 +15637,7 @@
 			(uuid "0b2aa095-11b2-44bc-85de-8874b3bae87b")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR07")
 					(unit 1)
@@ -15737,9 +15747,177 @@
 			(uuid "2e6e55bf-1061-480e-8e5b-0e3f8e57e866")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "eC_4p_v1-eagle-import:R-EU_R0805")
+		(at 115.57 72.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e148669-54c2-4dd0-b5ac-c8d60f2ce13a")
+		(property "Reference" "R13"
+			(at 117.475 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "330Ohm 0.125W @± %"
+			(at 119.38 69.088 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Thick Film Resistor"
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "GENERIC"
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "330Ohm 0.125W @± %"
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 115.57 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.4_AVDD" ""
+			(at 115.57 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bc340b94-bf7d-4e00-8935-4cc2dbb07ac9")
+		)
+		(pin "1"
+			(uuid "b48dc92c-b6a0-440f-a25e-607de8f77c3e")
+		)
+		(instances
+			(project "ReefRunDriver v1.3_26A"
+				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -15865,7 +16043,7 @@
 			(uuid "272edbbf-bd81-4152-ad13-e3a5a995bedf")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q2")
 					(unit 1)
@@ -16031,7 +16209,7 @@
 			(uuid "bf34ba80-cc07-415f-883c-b60d238aacd4")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C1")
 					(unit 1)
@@ -16141,7 +16319,7 @@
 			(uuid "f3342b2e-ef96-4b52-8f25-c683d489a1db")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D6")
 					(unit 1)
@@ -16251,7 +16429,7 @@
 			(uuid "10df3be6-1b4c-48bb-915b-38fa88a984a0")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D8")
 					(unit 1)
@@ -16419,7 +16597,7 @@
 			(uuid "1416b1ac-4330-427e-8db1-b1c947213bf3")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "L1")
 					(unit 1)
@@ -16529,7 +16707,7 @@
 			(uuid "2b875f1d-257b-4480-b523-82950cc34672")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D7")
 					(unit 1)
@@ -16701,7 +16879,7 @@
 			(uuid "29046ee4-b14f-4ab2-9211-8242d12c2790")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Y1")
 					(unit 1)
@@ -16779,7 +16957,7 @@
 			(uuid "837d1d00-858a-4aa7-8c45-02e2104710f0")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND031")
 					(unit 1)
@@ -16789,7 +16967,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 204.47 101.6 270)
+		(at 138.43 85.09 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16800,7 +16978,7 @@
 		(fields_autoplaced yes)
 		(uuid "78389948-0fa6-4482-a738-fe05271c21d7")
 		(property "Reference" "H5"
-			(at 208.28 101.5999 90)
+			(at 142.24 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16811,7 +16989,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 204.4701 104.14 0)
+			(at 138.4301 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16823,7 +17001,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
-			(at 204.47 101.6 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16834,7 +17012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 101.6 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16845,7 +17023,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 204.47 101.6 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16856,7 +17034,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 204.47 101.6 90)
+			(at 138.43 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16870,7 +17048,7 @@
 			(uuid "0481210f-a602-44a6-b700-90cc2b540df1")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H5")
 					(unit 1)
@@ -16985,7 +17163,7 @@
 			(uuid "2072bbcb-f2db-4303-a69e-223c8611f51d")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "L2")
 					(unit 1)
@@ -17063,7 +17241,7 @@
 			(uuid "a0160a96-9156-4fd2-966b-860004ce3419")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$06")
 					(unit 1)
@@ -17191,7 +17369,7 @@
 			(uuid "bcc39dbf-0b21-4802-b371-0169dbb70a6c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q1")
 					(unit 1)
@@ -17282,7 +17460,7 @@
 			(uuid "28c4a4c8-fa5d-4222-8b77-b7b385fda122")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H2")
 					(unit 1)
@@ -17360,7 +17538,7 @@
 			(uuid "7307c128-67ca-4511-a372-6622e5cd9e8e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR05")
 					(unit 1)
@@ -17437,7 +17615,7 @@
 			(uuid "01193c38-2136-4dbe-ac11-e60c3995585c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR014")
 					(unit 1)
@@ -17605,7 +17783,7 @@
 			(uuid "9abb81c2-6f9f-4996-90b0-7f20aa664d23")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C24")
 					(unit 1)
@@ -17615,7 +17793,7 @@
 	)
 	(symbol
 		(lib_id "eC_4p_v1-eagle-import:microbuilder_GND")
-		(at 191.77 101.6 270)
+		(at 125.73 85.09 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17625,7 +17803,7 @@
 		(dnp no)
 		(uuid "887729d7-7574-4289-aa47-e4d69b6a7e93")
 		(property "Reference" "#U$014"
-			(at 191.77 101.6 0)
+			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17636,7 +17814,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 100.076 0)
+			(at 123.19 83.566 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17647,7 +17825,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 101.6 0)
+			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17658,7 +17836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 101.6 0)
+			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17669,7 +17847,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 101.6 0)
+			(at 125.73 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17683,7 +17861,7 @@
 			(uuid "8b92d53a-75e6-4b03-822b-3b5dcea501d0")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$014")
 					(unit 1)
@@ -17761,7 +17939,7 @@
 			(uuid "14d2588c-b094-4022-be27-2ec3a2c85575")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND013")
 					(unit 1)
@@ -17839,7 +18017,7 @@
 			(uuid "b59bbd61-9687-4e98-81ba-68fdec80d504")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND020")
 					(unit 1)
@@ -17917,7 +18095,7 @@
 			(uuid "770e3ddf-1970-471b-b270-b9928da895f4")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND027")
 					(unit 1)
@@ -17994,7 +18172,7 @@
 			(uuid "e57f0d60-1320-4548-8399-5f63b7c67f35")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR03")
 					(unit 1)
@@ -18081,7 +18259,7 @@
 			(uuid "d9837c6e-ab0e-4509-8767-adfeb738038c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "S1")
 					(unit 1)
@@ -18160,7 +18338,7 @@
 			(uuid "2d587ed1-013d-4a82-ab3f-7faf3ef17d23")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND08")
 					(unit 1)
@@ -18328,7 +18506,7 @@
 			(uuid "9857be1b-d5b6-4da1-a569-23becd520811")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R4")
 					(unit 1)
@@ -18456,7 +18634,7 @@
 			(uuid "2167aec0-a2f1-49b0-a3c4-ec205e7c34bf")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q5")
 					(unit 1)
@@ -18466,7 +18644,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 195.58 43.18 270)
+		(at 166.37 30.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18476,7 +18654,7 @@
 		(dnp no)
 		(uuid "9562c203-bb00-4e97-be2e-8e0593501167")
 		(property "Reference" "#PWR01"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18487,7 +18665,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 199.39 43.18 0)
+			(at 170.18 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18497,7 +18675,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 43.18 0)
+			(at 166.37 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18508,7 +18686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 43.18 0)
+			(at 166.37 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18519,7 +18697,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 195.58 43.18 0)
+			(at 166.37 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18533,7 +18711,7 @@
 			(uuid "1bc43fce-f8e7-4b1e-9f79-b2f3591f55a9")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR01")
 					(unit 1)
@@ -18611,7 +18789,7 @@
 			(uuid "4e831b27-8e1c-4b86-8feb-4c5b49193c73")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$012")
 					(unit 1)
@@ -18689,7 +18867,7 @@
 			(uuid "90903086-1d1c-460f-b229-3e524281de6e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND012")
 					(unit 1)
@@ -18766,7 +18944,7 @@
 			(uuid "fc953d16-cdcb-4695-b0f7-babe0afc2b18")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR011")
 					(unit 1)
@@ -18934,7 +19112,7 @@
 			(uuid "40ca794b-c6fa-4d98-b980-009ce5f2c55e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C16")
 					(unit 1)
@@ -19102,7 +19280,7 @@
 			(uuid "567c359b-6399-4dc2-84e7-b434152af737")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R8")
 					(unit 1)
@@ -19180,7 +19358,7 @@
 			(uuid "535b8527-066f-4ec7-96e9-19d903bcbc98")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$011")
 					(unit 1)
@@ -19258,7 +19436,7 @@
 			(uuid "88309255-dc59-405f-af75-ffc22ed51069")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#PWR010")
 					(unit 1)
@@ -19426,7 +19604,7 @@
 			(uuid "b93f0150-b5ff-4354-89fb-02a252a206dd")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R7")
 					(unit 1)
@@ -19530,7 +19708,7 @@
 			(uuid "61dfbae3-4053-47da-b7b9-a7ade9e688d3")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D3")
 					(unit 1)
@@ -19609,7 +19787,7 @@
 			(uuid "92ce27d5-252a-482e-b8de-22511125c3c2")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND029")
 					(unit 1)
@@ -19687,7 +19865,7 @@
 			(uuid "ebc73445-ec57-4c36-bcce-630dee40adba")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND014")
 					(unit 1)
@@ -19802,7 +19980,7 @@
 			(uuid "5dbcbcbb-2de5-49b2-bdd7-bd413601cae3")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C5")
 					(unit 1)
@@ -19881,7 +20059,7 @@
 			(uuid "a2d0fa00-5547-488f-8aa2-3b796bfbf789")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND05")
 					(unit 1)
@@ -19891,7 +20069,7 @@
 	)
 	(symbol
 		(lib_id "eC_4p_v1-eagle-import:R-EU_R0805")
-		(at 180.34 52.07 0)
+		(at 151.13 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19901,7 +20079,7 @@
 		(dnp no)
 		(uuid "b7523250-58f5-4684-afb5-a4662c470023")
 		(property "Reference" "R2"
-			(at 178.435 50.8 0)
+			(at 149.225 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19911,8 +20089,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10 kOhm 0.125W @±1%"
-			(at 176.53 55.372 0)
+		(property "Value" "33 kOhm 0.125W @±1%"
+			(at 147.32 42.672 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19924,7 +20102,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19935,7 +20113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19946,7 +20124,7 @@
 			)
 		)
 		(property "Description" "Thick Film Resistor"
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19957,7 +20135,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "GENERIC"
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19967,8 +20145,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "10 kOhm 0.125W @±1%"
-			(at 180.34 52.07 0)
+		(property "Manufacturer_Part_Number" "33 kOhm 0.125W @±1%"
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19979,7 +20157,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19989,7 +20167,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19999,7 +20177,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20010,7 +20188,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20021,7 +20199,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20032,7 +20210,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 180.34 52.07 0)
+			(at 151.13 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20049,7 +20227,7 @@
 			(uuid "148952fd-e8ce-4a55-9192-377052c7d56c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R2")
 					(unit 1)
@@ -20230,7 +20408,7 @@
 			(uuid "d674d4c2-8e3a-4ba4-9990-85bb6b7e8bca")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "U1")
 					(unit 1)
@@ -20308,7 +20486,7 @@
 			(uuid "5e60d073-aae7-420c-ac80-78abecc7934b")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND018")
 					(unit 1)
@@ -20386,7 +20564,7 @@
 			(uuid "d5a6fb22-476f-4632-861d-05cdd4405013")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND011")
 					(unit 1)
@@ -20514,7 +20692,7 @@
 			(uuid "92c521e0-1a90-4a2d-b529-d51c228204c5")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q4")
 					(unit 1)
@@ -20630,7 +20808,7 @@
 			(uuid "7c6cee35-9656-4de1-a6f1-e29b79088512")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "U4")
 					(unit 1)
@@ -20745,7 +20923,7 @@
 			(uuid "de921503-96e1-430e-b05e-2de84b03715c")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C19")
 					(unit 1)
@@ -20824,7 +21002,7 @@
 			(uuid "f37c1fcd-f5e5-4bdb-8b69-6683ded4e5f5")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND02")
 					(unit 1)
@@ -20915,7 +21093,7 @@
 			(uuid "ea523538-7115-48f0-a817-c63e0f78ccff")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H3")
 					(unit 1)
@@ -21081,7 +21259,7 @@
 			(uuid "f979e326-27ef-47c6-bd2b-389651c00e27")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C9")
 					(unit 1)
@@ -21196,7 +21374,7 @@
 			(uuid "76770c7c-bed5-4238-9ef0-750ea35b8cbb")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R10")
 					(unit 1)
@@ -21274,7 +21452,7 @@
 			(uuid "88389a54-4138-4747-8cae-bb772472da6e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND016")
 					(unit 1)
@@ -21440,7 +21618,7 @@
 			(uuid "a3540ee5-8624-45a9-8c73-099db2b024dc")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C13")
 					(unit 1)
@@ -21556,7 +21734,7 @@
 			(uuid "711f4a6b-da0e-465a-9d07-c341c23de1ff")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C6")
 					(unit 1)
@@ -21566,7 +21744,7 @@
 	)
 	(symbol
 		(lib_id "eC_4p_v1-eagle-import:microbuilder_GND")
-		(at 187.96 66.04 0)
+		(at 158.75 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21576,7 +21754,7 @@
 		(dnp no)
 		(uuid "d23adad3-b5f8-43f9-b713-3b169d8c5657")
 		(property "Reference" "#U$01"
-			(at 187.96 66.04 0)
+			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21587,7 +21765,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.436 68.58 0)
+			(at 157.226 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21598,7 +21776,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 66.04 0)
+			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21609,7 +21787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 66.04 0)
+			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21620,7 +21798,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 66.04 0)
+			(at 158.75 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21634,7 +21812,7 @@
 			(uuid "6fb38151-da18-41ce-bc8b-56b3d06e1780")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$01")
 					(unit 1)
@@ -21713,7 +21891,7 @@
 			(uuid "396fb4b3-1e50-45e9-a9c4-b626c3b6c6cf")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND04")
 					(unit 1)
@@ -21828,7 +22006,7 @@
 			(uuid "bd2806f8-3f03-44e3-a176-317216bffcf6")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D4")
 					(unit 1)
@@ -21838,7 +22016,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4448WS")
-		(at 191.77 43.18 180)
+		(at 162.56 30.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21848,7 +22026,7 @@
 		(dnp no)
 		(uuid "d7660a5e-20dd-4c38-be8f-3bb37c09375b")
 		(property "Reference" "D1"
-			(at 191.77 45.72 0)
+			(at 162.56 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21858,7 +22036,7 @@
 			)
 		)
 		(property "Value" "RB751V40T1G"
-			(at 191.77 40.64 0)
+			(at 162.56 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21869,7 +22047,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 191.77 38.735 0)
+			(at 162.56 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21880,7 +22058,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/RB751V40T1-D.PDF"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21891,7 +22069,7 @@
 			)
 		)
 		(property "Description" "Vf - Forward Voltage: 370 mV"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21902,7 +22080,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21913,7 +22091,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "onsemi"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21924,7 +22102,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "RB751V40T1G"
-			(at 191.77 43.18 0)
+			(at 162.56 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21941,7 +22119,7 @@
 			(uuid "6de84183-a5ca-45c4-8a8f-3b92b00bec4a")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "D1")
 					(unit 1)
@@ -22019,7 +22197,7 @@
 			(uuid "50657f3e-6483-4cd8-8f25-457c8a2691b3")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND023")
 					(unit 1)
@@ -22187,7 +22365,7 @@
 			(uuid "ee89e157-0a78-43cc-b82b-0e456350693e")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C23")
 					(unit 1)
@@ -22265,7 +22443,7 @@
 			(uuid "288b755b-0887-44c1-ae02-df2f21eee096")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#U$013")
 					(unit 1)
@@ -22343,7 +22521,7 @@
 			(uuid "77232df7-eec0-444f-a777-adf98e63b536")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND028")
 					(unit 1)
@@ -22468,7 +22646,7 @@
 			(uuid "a6d8b1d7-578b-4028-a704-94061998c209")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "U3")
 					(unit 1)
@@ -22596,7 +22774,7 @@
 			(uuid "02a1aa09-5ce8-4193-8bf5-537e4718a5e2")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q3")
 					(unit 1)
@@ -22854,7 +23032,7 @@
 			(uuid "3b102c6b-e827-4a9a-bef0-d2006dd9acac")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "U2")
 					(unit 1)
@@ -23020,7 +23198,7 @@
 			(uuid "c88f001d-6d24-41bb-ab57-e5dee7e20efd")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C2")
 					(unit 1)
@@ -23188,7 +23366,7 @@
 			(uuid "762bafb1-29c3-4be2-b52c-6afd4dff1ef8")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R98")
 					(unit 1)
@@ -23267,7 +23445,7 @@
 			(uuid "e09cf6aa-e00e-4b43-a1b7-28016fe0393d")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND07")
 					(unit 1)
@@ -23395,7 +23573,7 @@
 			(uuid "f2cfeb7d-f3cd-415c-bdb5-55412346476b")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "Q6")
 					(unit 1)
@@ -23486,7 +23664,7 @@
 			(uuid "b053153b-7f48-45b2-8cc9-3e17e78a9497")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H1")
 					(unit 1)
@@ -23655,7 +23833,7 @@
 			(uuid "85d63a07-2b30-4f02-a440-86a43e755ce6")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R1")
 					(unit 1)
@@ -23734,7 +23912,7 @@
 			(uuid "e9ae7168-66ef-431e-bdfa-663982d5372f")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "#GND03")
 					(unit 1)
@@ -23900,7 +24078,7 @@
 			(uuid "e7343665-3898-48cd-a19b-6b60faced724")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C11")
 					(unit 1)
@@ -23910,7 +24088,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 199.39 115.57 90)
+		(at 133.35 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23921,7 +24099,7 @@
 		(fields_autoplaced yes)
 		(uuid "fcb5e616-0e25-467e-8780-560677827e2e")
 		(property "Reference" "H7"
-			(at 198.12 111.76 90)
+			(at 132.08 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23931,7 +24109,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 199.3899 113.03 0)
+			(at 133.3499 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23943,7 +24121,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
-			(at 199.39 115.57 0)
+			(at 133.35 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23954,7 +24132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 115.57 0)
+			(at 133.35 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23965,7 +24143,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 199.39 115.57 0)
+			(at 133.35 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23976,7 +24154,7 @@
 			)
 		)
 		(property "KLC_S4.4_AVDD" ""
-			(at 199.39 115.57 90)
+			(at 133.35 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23990,7 +24168,7 @@
 			(uuid "b10a0478-b668-4070-bf94-edae6c254188")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "H7")
 					(unit 1)
@@ -24105,7 +24283,7 @@
 			(uuid "dd0e179a-9d5f-437b-a6ce-8d5bae987269")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "R12")
 					(unit 1)
@@ -24271,7 +24449,7 @@
 			(uuid "14a53898-81f0-4cd6-bed0-49a8d94646ae")
 		)
 		(instances
-			(project "ReefRun Driver v1.3_26A"
+			(project "ReefRunDriver v1.3_26A"
 				(path "/e5556c32-6857-481d-82f9-31a8c573a7c4"
 					(reference "C7")
 					(unit 1)

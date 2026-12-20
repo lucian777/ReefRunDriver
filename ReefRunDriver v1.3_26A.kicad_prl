@@ -51,7 +51,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00000002_220088ad",
+    "visible_layers": "00000000_00000000_00000008_82002227",
     "zone_display_mode": 0
   },
   "git": {
@@ -61,7 +61,7 @@
     "ssh_key": "/Users/luc/.ssh/id_kicad_rsa"
   },
   "meta": {
-    "filename": "ReefRun Driver v1.3_26A.kicad_prl",
+    "filename": "ReefRunDriver v1.3_26A.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

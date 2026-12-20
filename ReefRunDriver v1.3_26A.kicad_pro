@@ -506,6 +506,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -817,13 +818,13 @@
         "uuid": "e5556c32-6857-481d-82f9-31a8c573a7c4"
       }
     ],
-    "used_designators": "C24,U6-7,#PWR15-16,#PWR19",
+    "used_designators": "#PWR15-16,#PWR19,C24,R13,U6-7",
     "variants": []
   },
   "sheets": [
     [
       "e5556c32-6857-481d-82f9-31a8c573a7c4",
-      "ReefRun Driver v1.3_26A"
+      "ReefRunDriver v1.3_26A"
     ]
   ],
   "text_variables": {},
